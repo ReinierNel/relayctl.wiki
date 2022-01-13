@@ -35,6 +35,29 @@ curl -s https://raw.githubusercontent.com/ReinierNel/relayctl/main/setup.sh | su
 
 This will start an interactive wizard, follow the prompts and answer all the questions, once done **relayclt** will be installed
 
+## Relay and Switches Indexing
+
+Note that in **relayctl** each relay and switch is given an index number based on the GPIO pin connected to,
+The below table indicates the relay and switch index number to GPIO pin mapping
+
+|**Relay Index**|**GPIO Number**|
+|---|---|
+|0|17|
+|1|18|
+|2|27|
+|3|22|
+|4|23|
+|5|24|
+
+|**Switch Index**|**GPIO Number**|
+|---|---|
+|0|25|
+|1|5|
+|2|6|
+|3|12|
+|4|13|
+|5|26|
+
 ## Whats Next
 
 Now that **relayctl** is installed you can do one of the following
