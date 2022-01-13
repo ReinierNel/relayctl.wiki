@@ -20,10 +20,6 @@ What can you use this for?
 
 Well, I mainly use it to automate when my water heater geysers switch on or off via the schedule feature to save some money on the utility bill, and when my home's reserve water supply gets low I switch on a water pump automatically using the external switches feature to top it up. But you could use it to switch on or off any appliance so long the relays connected to the Pi can support the amperage.
 
-## Index
-
-[Quick Start Guide](https://github.com/ReinierNel/relayctl/wiki/Quick-Start-Guide)
-
 
 
 
