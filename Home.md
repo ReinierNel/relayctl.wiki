@@ -22,13 +22,7 @@ Well, I mainly use it to automate when my water heater geysers switch on or off 
 
 ## Index
 
-* Quick Start Guide
-* Hardware
-* Parts List
-* Installation
-* User Manual
-* REST API
-
+* [https://github.com/ReinierNel/relayctl/wiki/Quick-Start-Guide](Quick Start Guide)
 
 
 
