@@ -1,4 +1,4 @@
-## Setup Raspberry Pi
+## Connect Relays and Switches to Raspberry Pi GPIO
 
 ![40PIN_GPIO](https://github.com/ReinierNel/relayctl/blob/5b5778a72f5b707e949197da8390f87c6b3e7c87/docs/raspberry-pi-gpio-pins2.jpg)
 
