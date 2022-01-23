@@ -58,7 +58,7 @@ Connect the jumper wire connected on GPIO 12 where your external switch is confi
 
 Notice that relay 2 has powered on
 
-Disconnect the jump from 5v and notice the relay going of again
+Disconnect the jump from 5v and notice the relay going off again
 
 Add a schedule to turn on relay 1 on and a schedule to turn relay 1 off. Wait for the time to pass and notice relay 1 switching on and then off based on the times added on the schedule
 
