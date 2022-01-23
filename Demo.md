@@ -60,7 +60,7 @@ Notice that relay 2 has powered on
 
 Disconnect the jump from 5v and notice the relay going off again
 
-Add a schedule to turn on relay 1 on and a schedule to turn relay 1 off. Wait for the time to pass and notice relay 1 switching on and then off based on the times added on the schedule
+Add a schedule to turn relay 1 on and a schedule to turn relay 1 off. Wait for the time to pass and notice relay 1 switching on and then off based on the times set in the schedule
 
 Remove all the schedules
 
@@ -68,8 +68,8 @@ Add a switch mapping for switch 0 and relay 1 on
 
 Add a switch mapping for switch 0 and relay 0 on
 
-Now connect the switch jumper cable back to 5v and notice all 3 relays switching on
+Now connect the switch jumper cable connected to GPIO 12 back to 5v and notice all 3 relays switching on
 
 ## Conclusion
 
-In this demo, we installed relayctl, and managed our relays remotely via the web interface to manually switch on and off, switch on and off based on schedule times and we mapped one and more relays to a single switch input so we can switch on our relays if an external switch was flipped on. 
+In this demo, we installed relayctl, and managed our relays remotely via the web interface to manually switch on and off a relay, switch on and off based on scheduled times and we mapped one and more relays to a single switch input so we can switch on our relays if an external switch was on or off. 
