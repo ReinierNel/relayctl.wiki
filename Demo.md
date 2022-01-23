@@ -40,7 +40,7 @@ Select GPIO 12 when asked where are your switches conencted
 
 When asked should the API be installed select OK
 
-Once the installation copy the API key generated to a note as we will need it to connect to the web interface on the next step
+Once the installation is done copy the API key generated to a notepad as we will need it to connect to the web interface on the next step
 
 ## Tests
 
