@@ -1,8 +1,6 @@
 If enabled the following REST Endpoints is exposed via port 80
 
-❗ I will add self-signed certificates later, and some refactoring might be done in order to optimize the API even more.
-
-⚠️ use at your own risk
+❗ By Default there is a self signed certificate installed
 
 ## API Path
 
@@ -67,19 +65,19 @@ NONE
 ```json
 {
     "status": "200 OK",
-    "0": {
+    "r0": {
         "script": "/etc/relayctl/relayctl.sh",
         "function": "check_gpio()",
         "gpio": "17",
         "state": "low"
     },
-    "1": {
+    "r1": {
         "script": "/etc/relayctl/relayctl.sh",
         "function": "check_gpio()",
         "gpio": "18",
         "state": "low"
     },
-    "2": {
+    "r2": {
         "script": "/etc/relayctl/relayctl.sh",
         "function": "check_gpio()",
         "gpio": "27",
@@ -228,14 +226,16 @@ NONE
 ```json
 {
     "status": "200 OK",
-    "Geyser1": {
+    "Geyser1-on": {
+        "name": "Geyser1-on",
         "start_time": "05:35:00",
         "end_time": "05:50:00",
         "days": "1 2 3 4 5 6 7",
         "relay": "0",
         "action": "on"
     },
-    "Geyser1": {
+    "Geyser1-off": {
+        "name": "Geyser1-off",
         "start_time": "05:50:00",
         "end_time": "06:00:00",
         "days": "1 2 3 4 5 6 7",
@@ -383,12 +383,14 @@ NONE
 {
     "status": "200 OK",
     "jojo 2400L": {
+        "name": "jojo 2400L",
         "input_index": "0",
         "relay_index": "2",
         "mode": "on",
         "cmd": "#null"
     },
     "test1": {
+        "name": "test1",
         "input_index": "1",
         "relay_index": "1",
         "mode": "on",
@@ -523,4 +525,4 @@ The output will be
 API KEY: [API-KEY]
 ```
 
-Copy the key generated and store in safe place.
+Copy the key generated and store it in a safe place.
