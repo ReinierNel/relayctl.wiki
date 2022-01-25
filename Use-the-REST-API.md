@@ -1,6 +1,6 @@
-If enabled the following REST Endpoints is exposed via port 80
+If enabled the following REST Endpoints is exposed via port 80 and 443
 
-❗ By Default there is a self signed certificate installed
+❗ By Default there is a self signed certificate installed use port 443 instead of 80
 
 ## API Path
 
