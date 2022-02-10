@@ -10,7 +10,7 @@
 |Assortment of cables|Connecting everything together|1|48 ZAR|https://www.robotics.org.za/RIB-COMBO-10?search=ribbon%20cable%20combo%20m-m%2C%20m-f%2C%20f-f%2010cm|
 |Swicthes|Represnets your external inputs|1 -6|10 ZAR|https://www.robotics.org.za/SWITCH2-4|
 
-> ℹ️ Note in my example I used 3 relays and one jumper cable as a switch
+> ℹ️ Note in my example I used 3 relays
 
 ## Hardware
 
@@ -18,7 +18,11 @@ Connect the GPIO Pins 17, 18 and 27 from the Pi to the breadboard using the male
 
 Connect the Relays to the Breadboard using male to female jumper cables
 
-Connect the jumper cable used the demonstrate an external switch to the Pi
+Connect the switch to the breadbaord and one end to 5v and the other to GPIO pin 22
+
+### Diagram
+
+![Diagram](https://raw.githubusercontent.com/ReinierNel/relayctl/main/docs/relayctl-demo.png)
 
 ## Software
 
