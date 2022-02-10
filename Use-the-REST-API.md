@@ -6,7 +6,7 @@ If enabled the following REST Endpoints is exposed via port 80 and 443
 
 The API reside on the following path
 
-`http://[ADDRESS_HERE]/api/v1/`
+`https://[ADDRESS_HERE]/api/v1/`
 
 `[ADDRESS_HERE]` refers to the Raspberry pi's IP address or Domain name
 
@@ -42,7 +42,7 @@ NONE
 
 ```bash
 curl --location --request GET 'http://[ADDRESS_HERE]/api/v1/health/' \
---header 'Authorization: Bearer [API-KEY-HERE]'
+--header 'APIKEY: [API-KEY-HERE]'
 ```
 
 ***
@@ -90,7 +90,7 @@ NONE
 
 ```bash
 curl --location --request GET 'http://[ADDRESS_HERE]/api/v1/relays/' \
---header 'Authorization: Bearer [API-KEY-HERE]'
+--header 'APIKEY: [API-KEY-HERE]'
 ```
 ***
 
@@ -127,7 +127,7 @@ NONE
 
 ```bash
 curl --location --request GET 'http://[ADDRESS_HERE]/api/v1/relays/0/status' \
---header 'Authorization: Bearer [API-KEY-HERE]'
+--header 'APIKEY: [API-KEY-HERE]'
 ```
 
 ***
@@ -165,7 +165,7 @@ NONE
 
 ```bash
 curl --location --request GET 'http://[ADDRESS_HERE]/api/v1/relays/0/on' \
---header 'Authorization: Bearer [API-KEY-HERE]'
+--header 'APIKEY: [API-KEY-HERE]'
 ```
 
 ***
@@ -203,7 +203,7 @@ NONE
 
 ```bash
 curl --location --request GET 'http://[ADDRESS_HERE]/api/v1/relays/0/off' \
---header 'Authorization: Bearer [API-KEY-HERE]'
+--header 'APIKEY: [API-KEY-HERE]'
 ```
 
 ***
@@ -249,7 +249,7 @@ NONE
 
 ```bash
 curl --location --request GET 'http://[ADDRESS_HERE]/api/v1/schedules/' \
---header 'Authorization: Bearer [API-KEY-HERE]'
+--header 'APIKEY: [API-KEY-HERE]'
 ```
 
 ***
@@ -295,7 +295,7 @@ POST
 
 ```bash
 curl --location --request POST 'http://[ADDRESS_HERE]/api/v1/schedules/add' \
---header 'Authorization: Bearer [API-KEY-HERE]' \
+--header 'APIKEY: [API-KEY-HERE]' \
 --header 'Content-Type: application/json' \
 --data-raw '{
     "name": "example",
@@ -349,7 +349,7 @@ DELETE
 
 ```bash
 curl --location --request DELETE 'http://[ADDRESS_HERE]/api/v1/schedules/delete' \
---header 'Authorization: Bearer [API-KEY-HERE]' \
+--header 'APIKEY: [API-KEY-HERE]' \
 --header 'Content-Type: application/json' \
 --data-raw '{
     "name": "example2",
@@ -403,7 +403,7 @@ NONE
 
 ```bash
 curl --location --request GET 'http://[ADDRESS_HERE]/api/v1/switches/' \
---header 'Authorization: Bearer [API-KEY-HERE]'
+--header 'APIKEY: [API-KEY-HERE]'
 ```
 
 ***
@@ -446,7 +446,7 @@ POST
 
 ```bash
 curl --location --request POST 'http://[ADDRESS_HERE]/api/v1/switches/add' \
---header 'Authorization: Bearer [API-KEY-HERE]' \
+--header 'APIKEY: [API-KEY-HERE]' \
 --header 'Content-Type: application/json' \
 --data-raw '{
     "name": "example",
@@ -496,7 +496,7 @@ DELETE
 
 ```bash
 curl --location --request DELETE'http://[ADDRESS_HERE]/api/v1/switches/delete' \
---header 'Authorization: Bearer [API-KEY-HERE]' \
+--header 'APIKEY: [API-KEY-HERE]' \
 --header 'Content-Type: application/json' \
 --data-raw '{
     "name": "example",
